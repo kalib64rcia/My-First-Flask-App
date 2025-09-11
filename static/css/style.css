@@ -1,0 +1,135 @@
+:root {
+    /* Variables */
+    --bg-color: rgb(30, 30, 30);
+    --teal-dark: rgb(0, 80, 80);
+    --btn-color: rgb(255, 255, 200);
+    --btn-hover: rgb(255, 255, 160);
+    --width-size: 500px;
+}
+
+body {
+    display: grid;
+    font-family: monospace;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    margin: 50px;
+}
+
+main {
+    width: auto;
+    height: auto;
+    border-radius: 40px;
+    background-color: var(--bg-color);
+    box-shadow: 0 0 20px black;
+    padding: 45px;
+}
+
+header {
+    width: auto;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+    background-color: var(--bg-color);
+    box-shadow: 0 0 20px black inset;
+}
+
+.splash {
+    font-size: 40px;
+    text-align: center;
+    text-shadow: 3px 3px var(--teal-dark);
+    color: white;
+    margin: 0;
+}
+
+.section-input {
+    padding: 30px;
+    box-sizing: border-box;
+    width: var(--width-size);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: teal;
+    justify-self: center;
+    align-items: center;
+}
+
+form {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    gap: 7px;
+}
+
+label {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 20px;
+    text-shadow: 2px 2px var(--teal-dark);
+}
+
+input {
+    width: 400px;
+    height: 70px;
+    text-indent: 20px;
+    box-sizing: border-box;
+    font-family: monospace;
+    border-color: black;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+button,
+.btn-reset {
+    width: 400px;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: var(--btn-color);
+    transition-duration: 0.3s;
+    font-family: monospace;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+button:hover,
+.btn-reset:hover {
+    background-color: var(--btn-hover);
+}
+
+.btn-reset {
+    padding-top: 16px;
+    text-align: center;
+    text-decoration: none;
+    border: 2px outset black;
+    color: black;
+}
+
+.btn-reset:active {
+    border: 2px inset black;
+}
+
+.section-output {
+    box-sizing: border-box;
+    width: var(--width-size);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: white;
+    align-content: center;
+    white-space: nowrap;
+    line-height: 30px;
+    height: auto;
+}
+
+.grade,
+.fgrade,
+.result {
+    font-size: 25px;
+    text-align: center;
+}
+
+.result {
+    padding-bottom: 8px;
+}

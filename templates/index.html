@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1 class="splash">MY FIRST FLASK APP</h1>
+        </header>
+        <section class="section-input">
+            <form action="/validateGrade" method="post">
+                <label for="grade"><b>Grade Validation</b></label>
+                <input type="number" name="grade" min="50" max="100" placeholder="Enter your grade (50-100)" required>
+                <button type="submit"><b>Submit</b></button>
+                <a class="btn-reset" href="/"><b>Reset</b></a>
+            </form>
+        </section>
+        <section class="section-output">
+            <h1 class="grade" style="color: {{ color }};">{{ grade }}</h1>
+            <h1 class="fgrade" style="color: {{ color }};">{{ fgrade }}</h1>
+            <h1 class="result" style="color: {{ color }};">{{ result }}</h1>
+        </section>
+    </main>
+</body>
+
+</html>
